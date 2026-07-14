@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Virtual Environment
+venv/
+.venv/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Generated blogs
+*.md
+*.json
+
+# Images
+images/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
